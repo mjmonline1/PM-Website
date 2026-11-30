@@ -910,6 +910,56 @@
     "curated": true
   },
   {
+    "slug": "bible-word-search-gospels-life-of-christ",
+    "asin": "B0HT8MHBMJ",
+    "title": "Bible Word Search: The Gospels & Life of Christ",
+    "collection": "Word Search",
+    "type": "wordsearch",
+    "blurb": "Large print Catholic edition — 99 Gospel puzzles, a scripture fact on every page",
+    "subtitle": "The Gospels & Life of Christ: Large Print Catholic Edition, Vol 1",
+    "intro": [
+      "Ninety-nine large print word search puzzles built around the Gospels and the life of Christ, from the Douay-Rheims text – the Nativity to the Resurrection, the parables and miracles, the Apostles and the Passion, and the Catholic devotions that grew up around them – plus a true scripture fact on every single page."
+    ],
+    "highlights": [
+      "99 themed word search puzzles – parables, miracles, the Apostles, the Passion, Marian devotion and more",
+      "A true scripture fact on every page – learn while you search",
+      "3 difficulty levels – 33 easy, 33 medium, 33 hard",
+      "Large print grids that are easy on the eyes",
+      "Full solutions at the back"
+    ],
+    "closing": "Open the Book, and begin the search.",
+    "suits": "The perfect gift for Catholic readers, Bible study groups, and anyone who loves spending time with scripture.",
+    "format": "Paperback, 8.5 x 11 in",
+    "bookNumber": 73,
+    "faqs": [
+      [
+        "How do I solve a word search?",
+        "Find each word from the list hidden in the grid and circle it. Words run in straight lines. Harder puzzles use bigger grids and longer words."
+      ],
+      [
+        "Is it large print?",
+        "Yes: large print grids that are easy on the eyes."
+      ],
+      [
+        "How hard are the puzzles?",
+        "There are three levels: 33 easy, 33 medium, 33 hard."
+      ],
+      [
+        "Are the answers included?",
+        "Yes. Full solutions are at the back."
+      ]
+    ],
+    "metaTitle": "Bible Word Search Large Print: The Gospels & Life of Christ (Catholic)",
+    "metaDescription": "99 Gospel Word Searches. A True Scripture Fact on Every Page. Ninety-nine large print word search puzzles built around the Gospels and the life of Christ,…",
+    "coverW": 464,
+    "coverH": 600,
+    "sample": {
+      "img": "bible-word-search-gospels-life-of-christ-sample.webp",
+      "alt": "Sample page from Bible Word Search: The Gospels & Life of Christ",
+      "caption": "Puzzle 1 from Bible Word Search: The Gospels & Life of Christ, exactly as printed in the book."
+    }
+  },
+  {
     "slug": "connections-puzzle-game-book",
     "asin": "B0D3CRSTXP",
     "title": "Connections Puzzle Game Book",
