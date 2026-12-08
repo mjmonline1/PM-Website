@@ -262,8 +262,8 @@ function printablePage(p) {
       </div>
       <p>3 pages: the puzzle, the answer key, and a peek at the full pack. Free to print and share for home, family and classroom use.</p>
       <div class="form-container">
-        <form name="printable-signup" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/printables/${p.slug}/thanks/">
-          <input type="hidden" name="form-name" value="printable-signup" />
+        <form name="signup-${p.slug}" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/printables/${p.slug}/thanks/">
+          <input type="hidden" name="form-name" value="signup-${p.slug}" />
           <input type="hidden" name="printable" value="${esc(p.slug)}" />
           <div hidden><label for="bot-field">Don't fill this out if you're human:</label><input id="bot-field" name="bot-field" /></div>
           <div class="form-group">
