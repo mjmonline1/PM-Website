@@ -5,5 +5,14 @@
   <link>https://www.thepuzzlemonsters.com/</link>
   <description>Free printable word searches with answer keys.</description>
   <atom:link href="https://www.thepuzzlemonsters.com/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Free New Year's Eve Word Search Printable (PDF + Answer Key)</title>
+    <link>https://www.thepuzzlemonsters.com/printables/new-years-eve-word-search/</link>
+    <guid isPermaLink="true">https://www.thepuzzlemonsters.com/printables/new-years-eve-word-search/</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Free printable New Year's Eve word search with answer key. Countdown to Midnight theme, easy level, fun fact included. US Letter and A4 PDF.</description>
+    <enclosure url="https://www.thepuzzlemonsters.com/images/printables/new-years-eve-word-search-pin.jpg" length="186357" type="image/jpeg"/>
+    <media:content url="https://www.thepuzzlemonsters.com/images/printables/new-years-eve-word-search-pin.jpg" medium="image" type="image/jpeg" width="1000" height="1500"/>
+  </item>
 </channel>
 </rss>

@@ -1,0 +1,7 @@
+# Netlify short links. Printed QR codes point at these paths: change the target, never the path.
+# Each points at the Etsy shop until that pack's listing is live, then at the listing URL.
+/nye-pack          https://www.etsy.com/listing/4635142752  302
+/valentines-pack   https://www.etsy.com/shop/ThePuzzleMonsters  302
+/winter-pack       https://www.etsy.com/shop/ThePuzzleMonsters  302
+/st-patricks-pack  https://www.etsy.com/shop/ThePuzzleMonsters  302
+/easter-pack       https://www.etsy.com/shop/ThePuzzleMonsters  302
