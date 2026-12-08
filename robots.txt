@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /fleadh.html
+Disallow: /downloads/
 
 Sitemap: https://www.thepuzzlemonsters.com/sitemap.xml

@@ -30,13 +30,14 @@
     .printable-grid img { max-width: 100%; height: auto; box-shadow: 0 6px 18px rgba(0,0,0,.25); background: #fff; }
     .printable-grid .preview { width: 320px; }
     .printable-grid .pack { width: 520px; }
-    .dl-buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 16px; }
+    .consent { font-size: 0.85rem; opacity: 0.85; }
     .printable-list { text-align: left; display: inline-block; margin: 8px 0 16px; }
     .content-box p a:not(.btn-primary), .site-footer a { color: #fff; }
   </style>
 </head>
 <body>
   <div class="wrapper">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">The Puzzle Monsters</a> › Free printables › New Year's Eve</nav>
 
     <header class="content-box hero">
       <h1>Free New Year's Eve Word Search Printable</h1>
@@ -44,11 +45,20 @@
       <div class="printable-grid">
         <img class="preview" src="/images/printables/new-years-eve-word-search-page.webp" width="765" height="990" alt="Countdown to Midnight New Year's Eve word search puzzle page">
       </div>
-      <div class="dl-buttons">
-        <a class="btn-primary" href="/downloads/new-years-eve-word-search-free-letter.pdf" download>Download (US Letter PDF)</a>
-        <a class="btn-primary" href="/downloads/new-years-eve-word-search-free-a4.pdf" download>Download (A4 PDF)</a>
-      </div>
       <p>3 pages: the puzzle, the answer key, and a peek at the full pack. Free to print and share for home, family and classroom use.</p>
+      <div class="form-container">
+        <form name="printable-signup" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/printables/new-years-eve-word-search/thanks/">
+          <input type="hidden" name="form-name" value="printable-signup" />
+          <input type="hidden" name="printable" value="new-years-eve-word-search" />
+          <div hidden><label for="bot-field">Don't fill this out if you're human:</label><input id="bot-field" name="bot-field" /></div>
+          <div class="form-group">
+            <label for="email">Your email, and we'll take you straight to the download:</label>
+            <input id="email" type="email" name="email" autocomplete="email" required />
+          </div>
+          <button type="submit">Get my free word search</button>
+        </form>
+        <p class="consent">We'll also email you the odd free puzzle. No spam, unsubscribe any time.</p>
+      </div>
     </header>
 
     <section class="content-box">
